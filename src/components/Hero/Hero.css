@@ -35,30 +35,25 @@
     color: #9be15d;
     letter-spacing: 4px;
     font-weight: 600;
-
     animation: fadeDown .8s ease;
 }
 
 .hero-content h1 {
     font-size: 70px;
     margin: 20px 0;
-
     animation: fadeLeft 1s ease;
 }
 
 .hero-content p {
     font-size: 18px;
     line-height: 30px;
-
     margin-bottom: 35px;
-
     animation: fadeUp 1.2s ease;
 }
 
 .hero-btns {
     display: flex;
     gap: 20px;
-
     animation: zoomIn 1.4s ease;
 }
 
